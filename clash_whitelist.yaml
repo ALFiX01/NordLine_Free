@@ -1,6 +1,6 @@
 # NordLine_Free — режим «белые списки»
 # Клиент: Clash Meta / Mihomo (Clash Verge Rev, FlClash, Karing, Hiddify, Stash)
-# Серверов в конфиге: 177. Группа «🤖 АВТО» сама выбирает самый быстрый.
+# Серверов в конфиге: 146. Группа «🤖 АВТО» сама выбирает самый быстрый.
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -16,99 +16,35 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- name: '🇦🇹 Австрия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇬🇧 Великобритания #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 50.7.37.187
-  port: 443
-  uuid: 595d4958-bd60-4311-aa8c-9c5418e14662
+  server: 46.202.82.139
+  port: 8443
+  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: edge
-  servername: atddc.net
+  client-fingerprint: safari
+  servername: v1-dy.ixigua.com
   skip-cert-verify: false
   reality-opts:
-    public-key: kDJXh35MzDzGhgoU1xAs9xlhEv4lNjurGiqmkmp5TQQ
-    short-id: 30ec4b90cab66335
-- name: '🇦🇲 Армения #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+    public-key: CuZT-xRS29IIEmZieEulZroAP8-_c_0fEyZqk253QTM
+    short-id: c9aeca4f
+- name: '🇬🇧 Великобритания #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 178.160.229.121
+  server: 168.113.187.116
   port: 443
-  uuid: 595d4958-bd60-4311-aa8c-9c5418e14662
-  udp: true
-  network: xhttp
-  tls: true
-  client-fingerprint: firefox
-  servername: base.reservps.live
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 1DFPjPAr5meUaXBdTX2WMZu9BWV39TXV5N36Ske6_A0
-    short-id: a7df9e0cde3e1d79
-  xhttp-opts:
-    path: /api/v1/tiles
-    mode: packet-up
-    host: base.reservps.live
-- name: '🇧🇬 Болгария #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 78.159.246.34
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  network: xhttp
-  tls: true
-  client-fingerprint: firefox
-  servername: hotgrain.com
-  skip-cert-verify: false
-  xhttp-opts:
-    path: /api/v1/upload
-    mode: auto
-    host: hotgrain.com
-- name: '🇧🇬 Болгария #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: wqybut3g.edgecdn.pro
-  port: 443
-  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
-  udp: true
-  network: xhttp
-  tls: true
-  client-fingerprint: firefox
-  servername: hotgrain.com
-  skip-cert-verify: false
-  xhttp-opts:
-    path: /api/v1/upload
-    mode: auto
-    host: hotgrain.com
-- name: '🇬🇧 Великобритания #1 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 83.147.18.3
-  port: 443
-  uuid: 9f61cdf4-810d-4052-bbc7-2da0c8e20104
+  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
+  client-fingerprint: ios
+  servername: files.vpvi.store
+  alpn:
+  - http/1.1
   skip-cert-verify: false
-  reality-opts:
-    public-key: 3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA
-    short-id: fd8cf7e1173f0edb
-- name: '🇬🇧 Великобритания #2 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 83.147.18.3
-  port: 443
-  uuid: 9f61cdf4-810d-4052-bbc7-2da0c8e20104
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA
-    short-id: fd8cf7e1173f0edb
 - name: '🇬🇧 Великобритания #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 168.113.187.116
@@ -160,7 +96,7 @@ proxies:
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   servername: files.vpvi.store
   skip-cert-verify: false
 - name: '🇬🇧 Великобритания #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
@@ -172,284 +108,60 @@ proxies:
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: ios
-  servername: files.vpvi.store
-  alpn:
-  - http/1.1
-  skip-cert-verify: false
-- name: '🇬🇧 Великобритания #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 168.113.187.116
-  port: 443
-  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: files.vpvi.store
-  skip-cert-verify: false
-- name: '🇬🇧 Великобритания #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 168.113.187.116
-  port: 443
-  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: ios
-  servername: files.vpvi.store
-  alpn:
-  - http/1.1
-  skip-cert-verify: false
-- name: '🇬🇧 Великобритания #10 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: cdn7.salamfox.ir
-  port: 443
-  uuid: 7ee5caea-99d1-4789-b554-bd60eca242a3
-  udp: true
-  network: ws
-  tls: true
   client-fingerprint: chrome
-  servername: cdn7.salamfox.ir
+  servername: files.vpvi.store
   skip-cert-verify: false
-  ws-opts:
-    path: /7ee5caea-99d1-4789-b554-bd60eca242a3
-    headers:
-      Host: cdn7.salamfox.ir
 - name: '🇩🇪 Германия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 8.6.112.0
+  server: 213.189.8.2
   port: 443
-  uuid: 369686d3-3758-42e6-af32-36fcc2f425dc
+  uuid: 130f6ea6-98d7-4c23-a60f-445f447f68f7
   udp: true
-  network: ws
+  network: tcp
+  flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: chrome
-  servername: worker3.laneje8316.workers.dev
+  client-fingerprint: firefox
+  servername: de2.softlightgallery.com
   skip-cert-verify: false
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.laneje8316.workers.dev
+  reality-opts:
+    public-key: DPgy6aoLr31jW8K0fIOk6coV8PxoqyvTw9mXOLFbgUU
+    short-id: 021461cc1e7a419e
 - name: '🇩🇪 Германия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: eac64826-e281-49c2-88bf-cd0078675b09
+  server: de-124-9bmd.onemoretry.ru
+  port: 8444
+  uuid: 1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0
   udp: true
-  network: ws
+  network: xhttp
   tls: true
   client-fingerprint: firefox
-  servername: worker3.cexewob845.workers.dev
-  skip-cert-verify: false
-  ws-opts:
-    path: /Nu2VsE5wrioADb0C
-    headers:
-      Host: worker3.cexewob845.workers.dev
-- name: '🇩🇪 Германия #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: 4f5deb9f-3354-45ec-8f55-b2c6b4cb149a
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: worker3.tixid15058.workers.dev
-  skip-cert-verify: false
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.tixid15058.workers.dev
-- name: '🇩🇪 Германия #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: 3daa3f9c-9d4b-42bb-8eac-10688e6a1b46
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: worker3.kawad96201.workers.dev
-  skip-cert-verify: false
-  ws-opts:
-    path: /Nu2VsE5wrioADb0C
-    headers:
-      Host: worker3.kawad96201.workers.dev
-- name: '🇩🇪 Германия #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: 2ef30a82-2f35-42a7-8908-da4b6124f293
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: worker3.jiyaho8345.workers.dev
-  skip-cert-verify: false
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.jiyaho8345.workers.dev
-- name: '🇩🇪 Германия #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: e324f793-580c-43b7-9d23-58119efbcc9d
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: worker3.cexop17836.workers.dev
-  skip-cert-verify: false
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.cexop17836.workers.dev
-- name: '🇩🇪 Германия #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 185.65.148.53
-  port: 443
-  uuid: 44b71a9e-f67f-11f1-8881-3216dded6663
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: cdnd.cyberlabgames.ru
-  skip-cert-verify: false
-  reality-opts:
-    public-key: KLzMAwtvCSgC-4GcEDQ56HPcUeskcVEWdyZLwxULnyU
-    short-id: e34fbbe0114a2ae9
-- name: '🇩🇪 Германия #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 93.123.85.80
-  port: 8443
-  uuid: a709ec9d-9fbd-438b-8779-bf249668449f
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: cloud.sber.work
-  skip-cert-verify: false
-  reality-opts:
-    public-key: eM76ZrTWv3DONNy2Lpv-Qz_7Zud1W_BJHf_1X4Ss7mo
-    short-id: 25ec6a31c3851e38
-- name: '🇩🇪 Германия #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: cloud.sber.work
-  port: 8443
-  uuid: a709ec9d-9fbd-438b-8779-bf249668449f
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: cloud.sber.work
-  skip-cert-verify: false
-  reality-opts:
-    public-key: eM76ZrTWv3DONNy2Lpv-Qz_7Zud1W_BJHf_1X4Ss7mo
-    short-id: 25ec6a31c3851e38
-- name: '🇩🇪 Германия #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 189.74.106.195
-  port: 443
-  uuid: e37c7460-0d52-4c47-bc4e-930aa4d933b4
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: edge
-  servername: api.lindenfluss.top
-  skip-cert-verify: false
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-- name: '🇩🇪 Германия #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 189.74.106.195
-  port: 443
-  uuid: e37c7460-0d52-4c47-bc4e-930aa4d933b4
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: ios
-  servername: api.lindenfluss.top
-  skip-cert-verify: false
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-- name: '🇩🇪 Германия #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 189.74.106.195
-  port: 443
-  uuid: e37c7460-0d52-4c47-bc4e-930aa4d933b4
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: safari
-  servername: api.lindenfluss.top
-  skip-cert-verify: false
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-- name: '🇩🇪 Германия #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: 053d6a04-54c3-4134-bf73-15487f5edf29
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: firefox
-  servername: vizoai.art
+  servername: de-124-9bmd.onemoretry.ru
   alpn:
+  - h2
   - http/1.1
   skip-cert-verify: false
-  ws-opts:
-    path: /api/v2/transform
-    headers:
-      Host: vizoai.art
-- name: '🇩🇪 Германия #14 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  xhttp-opts:
+    path: /xh
+    mode: auto
+    host: de-124-9bmd.onemoretry.ru
+- name: '🇩🇪 Германия #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 31.58.243.37
-  port: 2083
-  uuid: 96178823-6630-421d-b8e5-d45f422f029f
+  server: de-124-9bmd.onemoretry.ru
+  port: 443
+  uuid: 1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0
   udp: true
-  network: grpc
-  tls: true
-  client-fingerprint: chrome
-  servername: login.vk.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU
-    short-id: 58c5b3ee013bdc8f
-  grpc-opts:
-    grpc-service-name: grpc-health-check
-- name: '🇩🇪 Германия #15 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 31.58.243.37
-  port: 2083
-  uuid: 96178823-6630-421d-b8e5-d45f422f029f
-  udp: true
-  network: grpc
+  network: tcp
+  flow: xtls-rprx-vision
   tls: true
   client-fingerprint: firefox
-  servername: login.vk.com
+  servername: de-124-9bmd.onemoretry.ru
   skip-cert-verify: false
   reality-opts:
-    public-key: Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU
-    short-id: 58c5b3ee013bdc8f
-  grpc-opts:
-    grpc-service-name: grpc-health-check
-- name: '🇩🇪 Германия #16 · 🌍 Блокировки · 📶 Белые списки'
+    public-key: hTAcx7yO0nlzv3eWkzqmhxvOFJiWh2WHaEjv37izyGc
+    short-id: 9c9f0f84b0e9c332
+- name: '🇩🇪 Германия #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: web.belka.tv
+  server: 161.104.105.155
   port: 20360
   uuid: 490fcb18-cefb-460e-845b-6806c043a527
   udp: true
@@ -462,119 +174,283 @@ proxies:
   reality-opts:
     public-key: D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo
     short-id: 26e2b503fada0e3a
-- name: '🇩🇪 Германия #17 · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇩🇪 Германия #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: journal14.pocketfern.top
+  server: de-124-9bmd.onemoretry.ru
+  port: 8444
+  uuid: 1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0
+  udp: true
+  network: xhttp
+  tls: true
+  client-fingerprint: firefox
+  servername: de-124-9bmd.onemoretry.ru
+  alpn:
+  - h2
+  - http/1.1
+  skip-cert-verify: false
+  xhttp-opts:
+    path: /xh
+    mode: auto
+    host: de-124-9bmd.onemoretry.ru
+- name: '🇩🇪 Германия #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 161.104.105.155
+  port: 20360
+  uuid: 490fcb18-cefb-460e-845b-6806c043a527
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: edge
+  servername: web.belka.tv
+  skip-cert-verify: false
+  reality-opts:
+    public-key: D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo
+    short-id: 26e2b503fada0e3a
+- name: '🇩🇪 Германия #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 130.78.20.57
   port: 443
-  uuid: 7f7246a7-10f6-443e-8d2b-91a84403d257
+  uuid: 98b845d5-853b-45d4-ac13-3fd76cfbbb87
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: de4.swcdn.xyz
+  skip-cert-verify: false
+  reality-opts:
+    public-key: eFo0DRrxqwDF2c99aEpSqh1bSzOZhy41h2drddNwyUE
+    short-id: 9d12079868304f37
+- name: '🇩🇪 Германия #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 161.104.105.155
+  port: 20360
+  uuid: 490fcb18-cefb-460e-845b-6806c043a527
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: web.belka.tv
+  skip-cert-verify: false
+  reality-opts:
+    public-key: D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo
+    short-id: 26e2b503fada0e3a
+- name: '🇩🇪 Германия #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: web.belka.tv
+  port: 20360
+  uuid: 490fcb18-cefb-460e-845b-6806c043a527
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: edge
+  servername: web.belka.tv
+  skip-cert-verify: false
+  reality-opts:
+    public-key: D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo
+    short-id: 26e2b503fada0e3a
+- name: '🇩🇪 Германия #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 161.104.105.155
+  port: 20360
+  uuid: 490fcb18-cefb-460e-845b-6806c043a527
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: qq
+  servername: web.belka.tv
+  skip-cert-verify: false
+  reality-opts:
+    public-key: D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo
+    short-id: 26e2b503fada0e3a
+- name: '🇩🇪 Германия #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 95.181.160.252
+  port: 443
+  uuid: 1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: de-124-9bmd.onemoretry.ru
+  skip-cert-verify: false
+  reality-opts:
+    public-key: hTAcx7yO0nlzv3eWkzqmhxvOFJiWh2WHaEjv37izyGc
+    short-id: 9c9f0f84b0e9c332
+- name: '🇩🇪 Германия #14 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 212.233.90.107
+  port: 443
+  uuid: 7391251d-3794-4065-bdb1-45a731bcd38a
+  udp: true
+  network: xhttp
+  tls: true
+  client-fingerprint: firefox
+  servername: www.amd.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: E117U_Otd3wOQ5Vzc6HuwfyT63PhLVchYdVgW0WgQS4
+    short-id: fd1b
+  xhttp-opts:
+    path: /90008b2c3cc8
+    mode: auto
+    host: www.amd.com
+- name: '🇩🇪 Германия #50 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 146.185.242.74
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
   udp: true
   network: ws
   tls: true
   client-fingerprint: ios
-  servername: journal14.pocketfern.top
+  servername: cedar74.tidecanvas.top
   alpn:
   - http/1.1
   skip-cert-verify: false
   ws-opts:
-    path: /api/editions/j14-de
+    path: /api/wash/v74-de
     headers:
-      Host: journal14.pocketfern.top
-- name: '🇩🇪 Германия #18 · 🌍 Блокировки · 📶 Белые списки'
+      Host: cedar74.tidecanvas.top
+- name: '🇩🇪 Германия #51 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: journal14.pocketfern.top
+  server: 146.185.242.74
   port: 443
-  uuid: 7f7246a7-10f6-443e-8d2b-91a84403d257
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  udp: true
+  network: ws
+  tls: true
+  client-fingerprint: safari
+  servername: cedar74.tidecanvas.top
+  alpn:
+  - http/1.1
+  skip-cert-verify: false
+  ws-opts:
+    path: /api/wash/v74-de
+    headers:
+      Host: cedar74.tidecanvas.top
+- name: '🇩🇪 Германия #52 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 146.185.242.74
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  udp: true
+  network: ws
+  tls: true
+  client-fingerprint: firefox
+  servername: cedar74.tidecanvas.top
+  alpn:
+  - http/1.1
+  skip-cert-verify: false
+  ws-opts:
+    path: /api/wash/v74-de
+    headers:
+      Host: cedar74.tidecanvas.top
+- name: '🇩🇪 Германия #53 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: cedar74.tidecanvas.top
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  udp: true
+  network: ws
+  tls: true
+  client-fingerprint: ios
+  servername: cedar74.tidecanvas.top
+  alpn:
+  - http/1.1
+  skip-cert-verify: false
+  ws-opts:
+    path: /api/wash/v74-de
+    headers:
+      Host: cedar74.tidecanvas.top
+- name: '🇩🇪 Германия #54 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: cedar74.tidecanvas.top
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  udp: true
+  network: ws
+  tls: true
+  client-fingerprint: firefox
+  servername: cedar74.tidecanvas.top
+  alpn:
+  - http/1.1
+  skip-cert-verify: false
+  ws-opts:
+    path: /api/wash/v74-de
+    headers:
+      Host: cedar74.tidecanvas.top
+- name: '🇩🇪 Германия #55 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: cedar74.tidecanvas.top
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  udp: true
+  network: ws
+  tls: true
+  client-fingerprint: safari
+  servername: cedar74.tidecanvas.top
+  alpn:
+  - http/1.1
+  skip-cert-verify: false
+  ws-opts:
+    path: /api/wash/v74-de
+    headers:
+      Host: cedar74.tidecanvas.top
+- name: '🇩🇪 Германия #56 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: cedar74.tidecanvas.top
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
   udp: true
   network: ws
   tls: true
   client-fingerprint: edge
-  servername: journal14.pocketfern.top
+  servername: cedar74.tidecanvas.top
   alpn:
   - http/1.1
   skip-cert-verify: false
   ws-opts:
-    path: /api/editions/j14-de
+    path: /api/wash/v74-de
     headers:
-      Host: journal14.pocketfern.top
-- name: '🇩🇪 Германия #19 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+      Host: cedar74.tidecanvas.top
+- name: '🇭🇰 Гонконг #1 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 78.159.246.34
-  port: 443
-  uuid: 48ef9638-de34-46d6-8542-685cd9801509
+  server: fanasdhj.fajksvle12.fandjlsadhlkadhlkqwdsadasjhas.com
+  port: 22612
+  uuid: 874c5e39-3a9d-44c4-bc3e-8425e798adc8
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: firefox
-  servername: media.imgpotok.top
-  skip-cert-verify: false
-  reality-opts:
-    public-key: zaw5Zm9Ojkr3Qygc-q1J0tOdiGeaDmTeQGsoqjZEsAE
-    short-id: 4784add9
-- name: '🇩🇪 Германия #20 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: journal14.pocketfern.top
-  port: 443
-  uuid: 7f7246a7-10f6-443e-8d2b-91a84403d257
-  udp: true
-  network: ws
-  tls: true
   client-fingerprint: chrome
-  servername: journal14.pocketfern.top
-  alpn:
-  - http/1.1
-  skip-cert-verify: false
-  ws-opts:
-    path: /api/editions/j14-de
-    headers:
-      Host: journal14.pocketfern.top
-- name: '🇩🇪 Германия #21 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: journal14.pocketfern.top
-  port: 443
-  uuid: 7f7246a7-10f6-443e-8d2b-91a84403d257
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: firefox
-  servername: journal14.pocketfern.top
-  alpn:
-  - http/1.1
-  skip-cert-verify: false
-  ws-opts:
-    path: /api/editions/j14-de
-    headers:
-      Host: journal14.pocketfern.top
-- name: '🇩🇪 Германия #34 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 172.67.74.177
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: site.check-looks.space
-  skip-cert-verify: false
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: '🇬🇷 Греция #1 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 85.90.197.220
-  port: 443
-  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
   servername: www.cloudflare.com
   skip-cert-verify: false
   reality-opts:
-    public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
-    short-id: 94acb54627612d43
+    public-key: aCMX1OLSOnNbaZoo6IIW6K93jMjCWaJRyJu1gOw-ig8
+    short-id: 4654f9b4
+- name: '🇮🇩 Индонезия #1 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: bezlag.online
+  port: 443
+  uuid: bbba29ce-0bc2-4334-8e08-7572fd93d6be
+  udp: true
+  network: ws
+  tls: true
+  client-fingerprint: firefox
+  servername: bezlag.online
+  alpn:
+  - http/1.1
+  skip-cert-verify: false
+  ws-opts:
+    path: /cart/sync/R7NHozmQ8Rhi?c=c31-id
+    headers:
+      Host: bezlag.online
 - name: '🇪🇸 Испания #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 46.28.71.247
@@ -590,22 +466,7 @@ proxies:
   reality-opts:
     public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
     short-id: 0dfc23fe80778c00
-- name: '🇪🇸 Испания #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 46.28.71.247
-  port: 443
-  uuid: 12c53e32-e589-47d6-b857-e4132294f767
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: www.cloudflare.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
-    short-id: 0dfc23fe80778c00
-- name: '🇪🇸 Испания #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇪🇸 Испания #2 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 46.28.71.247
   port: 443
@@ -615,6 +476,21 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   client-fingerprint: chrome
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
+    short-id: 0dfc23fe80778c00
+- name: '🇪🇸 Испания #3 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 46.28.71.247
+  port: 443
+  uuid: 12c53e32-e589-47d6-b857-e4132294f767
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
   servername: www.cloudflare.com
   skip-cert-verify: false
   reality-opts:
@@ -659,7 +535,7 @@ proxies:
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   servername: www.cloudflare.com
   skip-cert-verify: false
   reality-opts:
@@ -674,43 +550,28 @@ proxies:
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   servername: www.cloudflare.com
   skip-cert-verify: false
   reality-opts:
     public-key: R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU
     short-id: cd6065902eea7a02
-- name: '🇰🇿 Казахстан #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇰🇿 Казахстан #1 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 31.76.6.6
-  port: 8443
-  uuid: e8469823-d77b-40b0-987c-1056795bf925
+  server: 5.180.21.86
+  port: 443
+  uuid: 86e548ab-a33a-4cf6-98dd-2fa1158afaaa
   udp: true
-  network: xhttp
+  network: tcp
+  flow: xtls-rprx-vision
   tls: true
   client-fingerprint: firefox
-  servername: ed-ru3.dotinfo.cfd
+  servername: kazakhstan.letsconnectpoint.com
   skip-cert-verify: false
-  xhttp-opts:
-    path: /stream
-    mode: stream-one
-    host: ed-ru3.dotinfo.cfd
-- name: '🇰🇿 Казахстан #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 48.102.216.65
-  port: 8443
-  uuid: 680d1a4f-1e37-474a-a5fb-5baf26b177ce
-  udp: true
-  network: xhttp
-  tls: true
-  client-fingerprint: firefox
-  servername: ed-ru48.edgehubnet.com
-  skip-cert-verify: false
-  xhttp-opts:
-    path: /stream
-    mode: stream-one
-    host: ed-ru48.edgehubnet.com
-- name: '🇰🇿 Казахстан #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  reality-opts:
+    public-key: v36yrZJ-5Zikx9eh_SXaoDS2GuobOA4_WLagBVO0vxk
+    short-id: a9c3f7e2
+- name: '🇰🇿 Казахстан #2 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: mediakz-1cdn.cdcult.ru
   port: 443
@@ -725,7 +586,22 @@ proxies:
   reality-opts:
     public-key: 7CXK1PD8zAqU4jAD2hn4CyaLWQOutA76_WR3tdwQQno
     short-id: ''
-- name: '🇨🇦 Канада #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇰🇿 Казахстан #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 2.135.146.103
+  port: 443
+  uuid: 2af842e7-67c2-4a83-bf5a-b15562c2432e
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: mediakz-1cdn.cdcult.ru
+  skip-cert-verify: false
+  reality-opts:
+    public-key: 7CXK1PD8zAqU4jAD2hn4CyaLWQOutA76_WR3tdwQQno
+    short-id: ''
+- name: '🇨🇦 Канада #1 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 209.200.246.148
   port: 443
@@ -734,7 +610,7 @@ proxies:
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   servername: www.cloudflare.com
   skip-cert-verify: false
   reality-opts:
@@ -755,7 +631,22 @@ proxies:
   reality-opts:
     public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
     short-id: f98843107912e782
-- name: '🇨🇦 Канада #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇨🇦 Канада #3 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 209.200.246.148
+  port: 443
+  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
+    short-id: f98843107912e782
+- name: '🇨🇦 Канада #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 209.200.246.148
   port: 443
@@ -765,21 +656,6 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   client-fingerprint: random
-  servername: www.cloudflare.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
-    short-id: f98843107912e782
-- name: '🇨🇦 Канада #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 209.200.246.148
-  port: 443
-  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: chrome
   servername: www.cloudflare.com
   skip-cert-verify: false
   reality-opts:
@@ -800,7 +676,7 @@ proxies:
   reality-opts:
     public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
     short-id: 5c256336e3b673fa
-- name: '🇱🇻 Латвия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇱🇻 Латвия #2 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 195.123.213.28
   port: 443
@@ -815,69 +691,24 @@ proxies:
   reality-opts:
     public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
     short-id: 5c256336e3b673fa
-- name: '🇱🇹 Литва #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 31.76.34.76
-  port: 9443
-  uuid: 11001504-4fc5-49cb-85e8-e0b04d67c795
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: max.poppuri.site
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 98tHnUWqj1woitvM855tzcNuBMa7TmDapiO48Tbga1Q
-    short-id: 05dc925a
-- name: '🇱🇹 Литва #4 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 78.159.246.34
-  port: 443
-  uuid: 0b110f66-791c-4cf3-8c7b-a47bec212848
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: lts.xanka.best
-  skip-cert-verify: false
-  reality-opts:
-    public-key: dEFU_6GUGwQ-w0iPTjLx09-h_9iV2YXEL5KZb7RSYxs
-    short-id: d9128e746fe61e20
-- name: '🇱🇹 Литва #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 78.159.246.34
-  port: 443
-  uuid: 0b110f66-791c-4cf3-8c7b-a47bec212848
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: lts.xanka.best
-  skip-cert-verify: false
-  reality-opts:
-    public-key: dEFU_6GUGwQ-w0iPTjLx09-h_9iV2YXEL5KZb7RSYxs
-    short-id: d9128e746fe61e20
-- name: '🇱🇹 Литва #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 2xhggtut.edgecdn.pro
-  port: 443
-  uuid: 0b110f66-791c-4cf3-8c7b-a47bec212848
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: lts.xanka.best
-  skip-cert-verify: false
-  reality-opts:
-    public-key: dEFU_6GUGwQ-w0iPTjLx09-h_9iV2YXEL5KZb7RSYxs
-    short-id: d9128e746fe61e20
 - name: '🇳🇱 Нидерланды #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 51.158.206.26
+  server: 50.7.211.244
+  port: 443
+  uuid: 25541ed5-85d9-4b63-a434-ddb95df8c083
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: ozqlfmrivm.psiswldqkbkd.bid
+  alpn:
+  - h2
+  - http/1.1
+  skip-cert-verify: false
+- name: '🇳🇱 Нидерланды #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 51.158.206.34
   port: 23576
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   udp: true
@@ -885,21 +716,6 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   client-fingerprint: chrome
-  servername: fuck.rkn
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: '🇳🇱 Нидерланды #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 51.158.206.26
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
   servername: fuck.rkn
   skip-cert-verify: false
   reality-opts:
@@ -922,7 +738,7 @@ proxies:
     short-id: '01'
 - name: '🇳🇱 Нидерланды #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 51.158.206.34
+  server: 51.158.206.26
   port: 23576
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   udp: true
@@ -952,20 +768,46 @@ proxies:
     short-id: '01'
 - name: '🇳🇱 Нидерланды #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 212.87.190.1
-  port: 443
-  uuid: 6dfa261e-6527-47f1-b6c9-8db65d316a5d
+  server: 165.231.104.218
+  port: 8443
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   client-fingerprint: firefox
-  servername: s6xnqbaju7.mail.ru
+  servername: api-v2.adhara.gripe
+  alpn:
+  - h2
+  skip-cert-verify: false
+- name: '🇳🇱 Нидерланды #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 165.231.104.218
+  port: 8443
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: chrome
+  servername: api-v2.adhara.gripe
+  skip-cert-verify: false
+- name: '🇳🇱 Нидерланды #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 51.158.206.26
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: fuck.rkn
   skip-cert-verify: false
   reality-opts:
-    public-key: yFLxBuECh-1E4orYCdWSwVsu0CFPRyiZuGhTTq3Jkgc
-    short-id: 773766fc725cf7f2
-- name: '🇳🇱 Нидерланды #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+- name: '🇳🇱 Нидерланды #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 51.158.206.26
   port: 23576
@@ -980,478 +822,269 @@ proxies:
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-- name: '🇳🇱 Нидерланды #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 9.247.54.71
-  port: 8443
-  uuid: 9a715495-aa5e-488b-b2a4-36784ee6341d
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: www.ardmediathek.de
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 4IFrK2mEJSNBJEqyiWLvPgXGNjV8vK49SxPI0RmheWg
-    short-id: df130cd835587313
-- name: '🇳🇱 Нидерланды #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 45.137.203.230
-  port: 443
-  uuid: 3da201a0-cf6c-4690-b767-2feece3f6026
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: kejeci.hagrid-connected.com
-  alpn:
-  - h2
-  - http/1.1
-  skip-cert-verify: false
 - name: '🇳🇱 Нидерланды #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 185.65.148.151
+  server: 192.153.57.136
   port: 443
-  uuid: 44b71a9e-f67f-11f1-8881-3216dded6663
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: cdn.cyberlabgames.ru
-  skip-cert-verify: false
-  reality-opts:
-    public-key: OXGyPSVw3dd6qspyGo-9Fc_hEjylc9vHVHk1I1TlPwU
-    short-id: ''
-- name: '🇳🇱 Нидерланды #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 185.65.148.9
-  port: 443
-  uuid: 44b71a9e-f67f-11f1-8881-3216dded6663
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: cdnc.cyberlabgames.ru
-  skip-cert-verify: false
-  reality-opts:
-    public-key: OXGyPSVw3dd6qspyGo-9Fc_hEjylc9vHVHk1I1TlPwU
-    short-id: ''
-- name: '🇳🇱 Нидерланды #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: al3-gi6kb.vpvr4ib84nuv6hdkt.ru
-  port: 3172
-  uuid: 639beca6-8b7c-4f26-b0ea-b06148eec3ce
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: chrome
-  servername: al3-gi6kb.vpvr4ib84nuv6hdkt.ru
-  skip-cert-verify: false
-  reality-opts:
-    public-key: jK9K1gRsH3DPl3wmK8NAgK3TISAXwncP1LwKhFBT6l0
-    short-id: 13c76b2a42d85343
-- name: '🇳🇱 Нидерланды #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 177.202.118.140
-  port: 3172
-  uuid: 639beca6-8b7c-4f26-b0ea-b06148eec3ce
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: al3-gi6kb.vpvr4ib84nuv6hdkt.ru
-  skip-cert-verify: false
-  reality-opts:
-    public-key: jK9K1gRsH3DPl3wmK8NAgK3TISAXwncP1LwKhFBT6l0
-    short-id: 13c76b2a42d85343
-- name: '🇳🇱 Нидерланды #14 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 217.60.32.220
-  port: 443
-  uuid: 843cb179-12a6-4d45-9df3-7fb6e8ae0ac9
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: flowers.cxhub.su
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 2D5iZNQB9JBsikTs63iajJyYANingTRyxaBGADJgLX4
-    short-id: 895df44d08993cc4
-- name: '🇳🇱 Нидерланды #15 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: kejeci.hagrid-connected.com
-  port: 443
-  uuid: 954f7311-ebff-411e-ac47-188ad1f7e3cb
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: kejeci.hagrid-connected.com
-  alpn:
-  - h2
-  - http/1.1
-  skip-cert-verify: false
-- name: '🇳🇱 Нидерланды #16 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: gb1-7gk.wcloud.su
-  port: 3008
-  uuid: 51413ff2-53af-4354-9423-e6e375168439
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: gb1-7gk.wcloud.su
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 4dL5bzkMgItMhuCa_EOKwv0o5aKLkcWzdfbveS1b-XM
-    short-id: 54698f89d61affbc
-- name: '🇳🇱 Нидерланды #17 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 95.129.236.216
-  port: 443
-  uuid: f7d1590b-71c0-4008-8e14-b5532cf0fa86
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: qq
-  servername: static.media.crm.hourtley.com
-  skip-cert-verify: false
-  ws-opts:
-    path: /stream/video/ffmpeg
-    headers:
-      Host: static.media.crm.hourtley.com
-- name: '🇳🇱 Нидерланды #22 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: ridge79.nookandladle.xyz
-  port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: ios
-  servername: ridge79.nookandladle.xyz
-  alpn:
-  - http/1.1
-  skip-cert-verify: false
-  ws-opts:
-    path: /api/ridge/r79-nl
-    headers:
-      Host: ridge79.nookandladle.xyz
-- name: '🇳🇱 Нидерланды #26 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: ridge79.nookandladle.xyz
-  port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: safari
-  servername: ridge79.nookandladle.xyz
-  alpn:
-  - http/1.1
-  skip-cert-verify: false
-  ws-opts:
-    path: /api/ridge/r79-nl
-    headers:
-      Host: ridge79.nookandladle.xyz
-- name: '🇳🇱 Нидерланды #36 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: ru-nltw1.wemakecode.ru
-  port: 443
-  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
-  udp: true
-  network: xhttp
-  tls: true
-  client-fingerprint: firefox
-  servername: ru-nltw1.wemakecode.ru
-  skip-cert-verify: false
-  xhttp-opts:
-    path: /api/v2/nl-xhttp/
-    mode: auto
-    host: ru-nltw1.wemakecode.ru
-- name: '🇳🇱 Нидерланды #37 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: ridge79.nookandladle.xyz
-  port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: android
-  servername: ridge79.nookandladle.xyz
-  alpn:
-  - http/1.1
-  skip-cert-verify: false
-  ws-opts:
-    path: /api/ridge/r79-nl
-    headers:
-      Host: ridge79.nookandladle.xyz
-- name: '🇳🇱 Нидерланды #38 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: ru-nltw1.wemakecode.ru
-  port: 443
-  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
-  udp: true
-  network: xhttp
-  tls: true
-  client-fingerprint: chrome
-  servername: ru-nltw1.wemakecode.ru
-  skip-cert-verify: false
-  xhttp-opts:
-    path: /api/v2/nl-xhttp/
-    mode: auto
-    host: ru-nltw1.wemakecode.ru
-- name: '🇳🇱 Нидерланды #40 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: ru-nltw1.wemakecode.ru
-  port: 443
-  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
-  udp: true
-  network: xhttp
-  tls: true
-  client-fingerprint: ios
-  servername: ru-nltw1.wemakecode.ru
-  skip-cert-verify: false
-  xhttp-opts:
-    path: /api/v2/nl-xhttp/
-    mode: auto
-    host: ru-nltw1.wemakecode.ru
-- name: '🇳🇱 Нидерланды #59 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 185.86.145.83
-  port: 10667
-  uuid: 85acc4cb-b7c1-46db-91f5-d64b781bfac4
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: passport.yandex.ru
-  skip-cert-verify: false
-  reality-opts:
-    public-key: FRAR39JkMtmSLC1fsZxLehEittKBpdTlZqj0cf3k4Rc
-    short-id: d94d3f6d21961589
-- name: '🇵🇱 Польша #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 89.144.32.175
-  port: 3299
-  uuid: f61c23b0-084a-4a5a-be20-45e719b871df
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: pl1-gkvut.vpvr4ib84nuv6hdkt.ru
-  skip-cert-verify: false
-  reality-opts:
-    public-key: pEpkw28cuSWPSJdoOO51OhwYoTpX7pSE_DeURMAUNS8
-    short-id: 749278bdbdd70ed6
-- name: '🇵🇱 Польша #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 144.31.131.14
-  port: 443
-  uuid: 2c503dae-01ce-138b-9cca-2bfd360d0e5a
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: by2.nfnpx.online
-  skip-cert-verify: false
-  reality-opts:
-    public-key: jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8
-    short-id: 9169314a19131b2f
-- name: '🇵🇱 Польша #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 189.74.116.19
-  port: 443
-  uuid: e37c7460-0d52-4c47-bc4e-930aa4d933b4
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: ios
-  servername: api.vistulamap.cc
-  skip-cert-verify: false
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-- name: '🇵🇱 Польша #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 189.74.116.19
-  port: 443
-  uuid: e37c7460-0d52-4c47-bc4e-930aa4d933b4
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: api.vistulamap.cc
-  skip-cert-verify: false
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-- name: '🇵🇱 Польша #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 89.144.32.175
-  port: 3224
-  uuid: 800746b6-b106-436b-bba8-d8f6309dcd77
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: pl1-gkvut.vpvr4ib84nuv6hdkt.ru
-  skip-cert-verify: false
-  reality-opts:
-    public-key: Hjq75-uMDi33vh3i828p-H93EunQc2aQqlBZTi4eKS4
-    short-id: 091f532774d494ba
-- name: '🇵🇱 Польша #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 5.175.138.174
-  port: 443
-  uuid: 31352e3b-72ce-41a3-97d1-3587ab5c6d43
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: qq
-  servername: www.mowimy.net
-  skip-cert-verify: false
-  reality-opts:
-    public-key: B4jHpXdZG8clbVnJSGPo9iprONMdj_f1WOa1qYpbJhk
-    short-id: 8c856e3b0e81e282
-- name: '🇵🇱 Польша #8 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 150.251.113.34
-  port: 443
-  uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
-    short-id: 150a627d15154cf2
-- name: '🇵🇱 Польша #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: pl4.starmy.store
-  port: 443
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  uuid: d8b6dc58-0be7-499f-a297-df485454ee83
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   client-fingerprint: edge
-  servername: pl4.starmy.store
+  servername: stats.vk-portal.net
   skip-cert-verify: false
   reality-opts:
-    public-key: R1v_XvIRetYKeMeUwzQssYZMpCUfuJEZn5-XpZohGkI
-    short-id: bf47abd5b860d382
-- name: '🇵🇱 Польша #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+    public-key: p4Uj-M6ZjmBRb3-r-jGFamSfJTcxHSSaJhwmBGI_z1c
+    short-id: b932b20c0bfd34b5
+- name: '🇳🇱 Нидерланды #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: pl1-gkvut.vpvr4ib84nuv6hdkt.ru
-  port: 3224
-  uuid: 800746b6-b106-436b-bba8-d8f6309dcd77
+  server: nl-122-3ejl.onemoretry.ru
+  port: 443
+  uuid: 1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   client-fingerprint: firefox
-  servername: pl1-gkvut.vpvr4ib84nuv6hdkt.ru
+  servername: nl-122-3ejl.onemoretry.ru
   skip-cert-verify: false
   reality-opts:
-    public-key: Hjq75-uMDi33vh3i828p-H93EunQc2aQqlBZTi4eKS4
-    short-id: 091f532774d494ba
-- name: '🇵🇱 Польша #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+    public-key: puYUPXoQd24_aLmga-IDHL5H55pEy8AR2qSn3_GiWjU
+    short-id: 5c1ce2eb0a63ebbf
+- name: '🇳🇱 Нидерланды #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: pl1.efv.me
+  server: 31.59.190.43
+  port: 18443
+  uuid: 94da63e9-27f3-4a0e-8dea-3f9dbf3a92ec
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: pol.vernavpn.ru
+  skip-cert-verify: false
+  reality-opts:
+    public-key: CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk
+    short-id: ''
+- name: '🇳🇱 Нидерланды #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 185.4.115.100
   port: 443
-  uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
+  uuid: 130f6ea6-98d7-4c23-a60f-445f447f68f7
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: nl2.avxedge.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: TTrqLTCVw6ycTIcLiuIMwcpInJOq670HbgsYrPoM2Ao
+    short-id: 5cd00bdee1c7ceb3
+- name: '🇳🇱 Нидерланды #14 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: frame47.northcreek.top
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  network: ws
+  tls: true
+  client-fingerprint: ios
+  servername: frame47.northcreek.top
+  alpn:
+  - http/1.1
+  skip-cert-verify: false
+  ws-opts:
+    path: /api/frame/f47-nl
+    headers:
+      Host: frame47.northcreek.top
+- name: '🇳🇱 Нидерланды #15 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 72.56.8.47
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  network: ws
+  tls: true
+  client-fingerprint: firefox
+  servername: frame47.northcreek.top
+  alpn:
+  - http/1.1
+  skip-cert-verify: false
+  ws-opts:
+    path: /api/frame/f47-nl
+    headers:
+      Host: frame47.northcreek.top
+- name: '🇳🇱 Нидерланды #16 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 72.56.8.47
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: frame47.northcreek.top
+  alpn:
+  - http/1.1
+  skip-cert-verify: false
+  ws-opts:
+    path: /api/frame/f47-nl
+    headers:
+      Host: frame47.northcreek.top
+- name: '🇵🇱 Польша #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 144.31.29.107
+  port: 443
+  uuid: 130f6ea6-98d7-4c23-a60f-445f447f68f7
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: pl2.softlightgallery.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: iscM65EU3ArPWTmyGOsQeC86QxtKTC32QAKsXwbErzU
+    short-id: 44cb03c8fbe97bc6
+- name: '🇵🇱 Польша #2 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 83.243.86.209
+  port: 8443
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: durov.sky-vault.top
+  skip-cert-verify: false
+  reality-opts:
+    public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
+    short-id: 3cbc3d737fb9c4af
+- name: '🇵🇱 Польша #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: pl-01-01.kibosub.com
+  port: 443
+  uuid: 0ef9107b-1eee-4e2e-bfe2-a62c91db7576
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: pl-01-01.kibosub.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: d2QXVNMTOQId1hkH2QjgwSmmiAmV1VzuTGqKx60JLUs
+    short-id: ''
+- name: '🇵🇱 Польша #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: dobzhe.online
+  port: 443
+  uuid: 82bd5b5f-87ca-4815-b698-a4d2eaffe01d
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: dobzhe.online
+  skip-cert-verify: false
+  reality-opts:
+    public-key: sQzmwbj2F5yqsC8lQcVCRbJphuSGbPhi1aWxfbE8rV0
+    short-id: 5f58b1f13148f906
+- name: '🇵🇱 Польша #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 109.66.98.204
+  port: 443
+  uuid: 66a442a6-7ad5-4152-a946-310728902292
+  udp: true
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: e82d71t.pl10.hopnode.icu
+  skip-cert-verify: false
+  reality-opts:
+    public-key: cc2DBdRHmoQWaND5HxZrvHIys81R2T3Jc_jJ6FIJBzA
+    short-id: 9c698194d4fe48f4
+- name: '🇵🇱 Польша #6 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 109.66.98.204
+  port: 443
+  uuid: 66a442a6-7ad5-4152-a946-310728902292
+  udp: true
+  network: tcp
+  tls: true
+  client-fingerprint: firefox
+  servername: e82d71t.pl10.hopnode.icu
+  skip-cert-verify: false
+  reality-opts:
+    public-key: cc2DBdRHmoQWaND5HxZrvHIys81R2T3Jc_jJ6FIJBzA
+    short-id: 9c698194d4fe48f4
+- name: '🇵🇱 Польша #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: pl.onlysima.com
+  port: 443
+  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: edge
+  servername: pl.onlysima.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: avhpG5sM0XxJoIqlU1HFjeS7RmlDUkJ0ctjotrfWuhE
+    short-id: ''
+- name: '🇵🇱 Польша #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 90.156.150.130
+  port: 443
+  uuid: 2a016b5d-a3d1-418d-bb11-1eea29b9cd30
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: mev2.pixel-static.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: gtWbRxn203JiZhVkdmrSEjmZFOQL0Q19lXEsCXPBblg
+    short-id: c2425cc973554c5c
+- name: '🇵🇱 Польша #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: pl9.h1cloud.net
+  port: 25945
+  uuid: eb49d7c0-b97f-470a-86eb-323587467980
   udp: true
   network: xhttp
   tls: true
-  client-fingerprint: firefox
-  servername: pl1.efv.me
+  client-fingerprint: chrome
+  servername: cdn-pl.floweb.club
   skip-cert-verify: false
+  reality-opts:
+    public-key: KYtJJ_vpgfSod4XHA1vFE4_xe5nABx5_jel5P-asd2U
+    short-id: 022706ea9525069e
   xhttp-opts:
-    path: /api/v2/upload/498aee2dc35eba90cf437ae8
-    mode: stream-one
-    host: pl1.efv.me
-- name: '🇵🇱 Польша #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+    path: /assets
+    mode: auto
+    host: cdn-pl.floweb.club
+- name: '🇵🇱 Польша #10 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 90.156.150.83
-  port: 443
-  uuid: f9911f59-4bc8-4540-84b2-873a99bd0f1e
+  server: 179.253.95.62
+  port: 24443
+  uuid: c69f0b6f-6d22-4962-acc2-a3e092a9f88d
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   client-fingerprint: firefox
-  servername: mev1.pixel-static.com
+  servername: cdn.onecloudstream.com
   skip-cert-verify: false
   reality-opts:
-    public-key: qQ7JrjLIFK_U3bXdVW_fMwIkFmR1ie2zo0GrhjAVnVQ
-    short-id: 721553d9f058b0d7
-- name: '🇵🇱 Польша #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 46.254.19.228
-  port: 443
-  uuid: 10241fa1-bc23-40c0-b4d9-20a520e5fb30
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: eh.vk.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: X1M7Fd99WDlb1_5jDILCqBUPrrMoR4a1vpCEy71J2W4
-    short-id: ''
-- name: '🇵🇱 Польша #14 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 82.118.22.161
-  port: 443
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: www.cloudflare.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
-    short-id: fa3ea655619a3e78
-- name: '🇵🇱 Польша #15 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 82.118.22.161
-  port: 443
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: safari
-  servername: www.cloudflare.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
-    short-id: fa3ea655619a3e78
-- name: '🇵🇱 Польша #16 · 🌍 Блокировки · 📶 Белые списки'
+    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
+    short-id: 630ef6ed156efe69
+- name: '🇵🇱 Польша #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 82.118.22.161
   port: 443
@@ -1466,7 +1099,37 @@ proxies:
   reality-opts:
     public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
     short-id: fa3ea655619a3e78
-- name: '🇵🇱 Польша #17 · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇵🇱 Польша #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 82.118.22.161
+  port: 443
+  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
+    short-id: fa3ea655619a3e78
+- name: '🇵🇱 Польша #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 82.118.22.161
+  port: 443
+  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: safari
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
+    short-id: fa3ea655619a3e78
+- name: '🇵🇱 Польша #14 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 82.118.22.161
   port: 443
@@ -1520,7 +1183,7 @@ proxies:
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: firefox
+  client-fingerprint: random
   servername: www.cloudflare.com
   skip-cert-verify: false
   reality-opts:
@@ -1535,7 +1198,7 @@ proxies:
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: random
+  client-fingerprint: firefox
   servername: www.cloudflare.com
   skip-cert-verify: false
   reality-opts:
@@ -1550,7 +1213,7 @@ proxies:
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: chrome
+  client-fingerprint: random
   servername: www.cloudflare.com
   skip-cert-verify: false
   reality-opts:
@@ -1558,19 +1221,19 @@ proxies:
     short-id: 9c56fddf237e8eaf
 - name: '🇺🇸 США #2 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 207.244.243.12
+  server: 195.211.98.43
   port: 443
-  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+  uuid: 1b4b11d5-4c2d-4533-9a55-636757cdee94
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: random
+  client-fingerprint: chrome
   servername: www.cloudflare.com
   skip-cert-verify: false
   reality-opts:
-    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
-    short-id: d5f348390b201e86
+    public-key: xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA
+    short-id: 9c56fddf237e8eaf
 - name: '🇺🇸 США #3 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 195.211.98.43
@@ -1588,215 +1251,111 @@ proxies:
     short-id: 9c56fddf237e8eaf
 - name: '🇺🇸 США #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 47.253.226.114
-  port: 443
-  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  server: 149.40.57.135
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  servername: cloudflare.com
   skip-cert-verify: false
   reality-opts:
-    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
-    short-id: ''
-- name: '🇺🇸 США #5 · 🌍 Блокировки · 📶 Белые списки'
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '🇺🇸 США #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 195.211.98.43
-  port: 443
-  uuid: 1b4b11d5-4c2d-4533-9a55-636757cdee94
+  server: 15.204.97.219
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: random
-  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  servername: fuck.rkn
   skip-cert-verify: false
   reality-opts:
-    public-key: xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA
-    short-id: 9c56fddf237e8eaf
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
 - name: '🇺🇸 США #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 47.253.226.114
-  port: 443
-  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  server: 15.204.97.219
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: ios
-  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  servername: fuck.rkn
   skip-cert-verify: false
   reality-opts:
-    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
-    short-id: ''
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
 - name: '🇺🇸 США #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 47.253.226.114
-  port: 443
-  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  server: 64.186.244.130
+  port: 18443
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
   udp: true
-  network: tcp
-  flow: xtls-rprx-vision
+  network: ws
   tls: true
   client-fingerprint: chrome
-  servername: www.cloudflare.com
+  servername: senflarelink-node-2de91d.pages.dev
   skip-cert-verify: false
-  reality-opts:
-    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
-    short-id: ''
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-2de91d.pages.dev
 - name: '🇺🇸 США #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 162.159.138.144
-  port: 8443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  server: 69.63.194.9
+  port: 16002
+  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
   udp: true
   network: ws
   tls: true
   client-fingerprint: chrome
-  servername: iok990.pages.dev
+  servername: senflarelink-node-1hkndw.pages.dev
   skip-cert-verify: false
   ws-opts:
     path: /
     headers:
-      Host: iok990.pages.dev
+      Host: senflarelink-node-1hkndw.pages.dev
 - name: '🇺🇸 США #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 47.253.226.114
+  server: clash.zehh.de5.net
   port: 443
-  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  uuid: 753c69a3-c2c5-42fc-b212-d65be44eff11
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   client-fingerprint: firefox
-  servername: www.cloudflare.com
+  servername: gateway.icloud.com
   skip-cert-verify: false
   reality-opts:
-    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
-    short-id: ''
-- name: '🇺🇸 США #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
+    short-id: c5265be9bcd5c30c
+- name: '🇺🇸 США #10 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 104.19.59.172
-  port: 2087
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  server: zzzzzzzz.66-02.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
   udp: true
-  network: ws
+  network: grpc
   tls: true
   client-fingerprint: chrome
-  servername: iok990.pages.dev
+  servername: zzzzzzzz.66-02.kdns.fr
+  alpn:
+  - h2
+  - http/1.1
   skip-cert-verify: false
-  ws-opts:
-    path: /
-    headers:
-      Host: iok990.pages.dev
-- name: '🇺🇸 США #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 104.18.40.114
-  port: 2096
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: iok990.pages.dev
-  skip-cert-verify: false
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: iok990.pages.dev
-- name: '🇺🇸 США #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 162.159.236.202
-  port: 2083
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: iok990.pages.dev
-  skip-cert-verify: false
-  ws-opts:
-    path: /
-    headers:
-      Host: iok990.pages.dev
-- name: '🇺🇸 США #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 162.159.152.114
-  port: 8443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: iok990.pages.dev
-  skip-cert-verify: false
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: iok990.pages.dev
-- name: '🇺🇸 США #14 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 172.67.163.124
-  port: 2083
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: iok990.pages.dev
-  skip-cert-verify: false
-  ws-opts:
-    path: /
-    headers:
-      Host: iok990.pages.dev
-- name: '🇺🇸 США #15 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 162.159.152.91
-  port: 8443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: iok990.pages.dev
-  skip-cert-verify: false
-  ws-opts:
-    path: /
-    headers:
-      Host: iok990.pages.dev
-- name: '🇺🇸 США #16 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 15.204.97.219
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: fuck.rkn
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: '🇺🇸 США #17 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 15.204.97.219
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: chrome
-  servername: fuck.rkn
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-- name: '🇺🇸 США #18 · 🌍 Блокировки · 📶 Белые списки'
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: '🇺🇸 США #14 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 195.123.240.65
   port: 443
@@ -1805,28 +1364,13 @@ proxies:
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: firefox
+  client-fingerprint: ios
   servername: www.cloudflare.com
   skip-cert-verify: false
   reality-opts:
     public-key: StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE
     short-id: 19296c9f1bf9c7b1
-- name: '🇺🇸 США #19 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 47.251.108.158
-  port: 443
-  uuid: 975fc322-6e38-434b-a53c-d39fed49b9a9
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs
-    short-id: 896f52ba2cfca903
-- name: '🇺🇸 США #20 · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇺🇸 США #15 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 47.251.108.158
   port: 443
@@ -1841,22 +1385,7 @@ proxies:
   reality-opts:
     public-key: SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs
     short-id: 896f52ba2cfca903
-- name: '🇺🇸 США #27 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 47.251.108.158
-  port: 443
-  uuid: 975fc322-6e38-434b-a53c-d39fed49b9a9
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: ios
-  servername: www.cloudflare.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs
-    short-id: 896f52ba2cfca903
-- name: '🇺🇸 США #64 · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇺🇸 США #16 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 47.251.108.158
   port: 443
@@ -1871,41 +1400,11 @@ proxies:
   reality-opts:
     public-key: SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs
     short-id: 896f52ba2cfca903
-- name: '🇺🇸 США #68 · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇺🇸 США #17 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 195.123.240.65
+  server: 47.251.108.158
   port: 443
-  uuid: ce18d0eb-5c71-41f9-96e5-1632e22456e4
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: random
-  servername: www.cloudflare.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE
-    short-id: 19296c9f1bf9c7b1
-- name: '🇺🇸 США #69 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 195.123.240.65
-  port: 443
-  uuid: ce18d0eb-5c71-41f9-96e5-1632e22456e4
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: ios
-  servername: www.cloudflare.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE
-    short-id: 19296c9f1bf9c7b1
-- name: '🇺🇸 США #77 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 2.24.124.64
-  port: 443
-  uuid: 719b9354-45e2-4718-8709-d965b64554db
+  uuid: 975fc322-6e38-434b-a53c-d39fed49b9a9
   udp: true
   network: tcp
   flow: xtls-rprx-vision
@@ -1914,9 +1413,9 @@ proxies:
   servername: www.cloudflare.com
   skip-cert-verify: false
   reality-opts:
-    public-key: zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls
-    short-id: 9f1fc5a631ef3126
-- name: '🇺🇸 США #79 · 🌍 Блокировки · 📶 Белые списки'
+    public-key: SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs
+    short-id: 896f52ba2cfca903
+- name: '🇺🇸 США #21 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 195.123.240.65
   port: 443
@@ -1931,7 +1430,7 @@ proxies:
   reality-opts:
     public-key: StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE
     short-id: 19296c9f1bf9c7b1
-- name: '🇺🇸 США #82 · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇺🇸 США #23 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 2.24.124.64
   port: 443
@@ -1946,7 +1445,7 @@ proxies:
   reality-opts:
     public-key: zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls
     short-id: 9f1fc5a631ef3126
-- name: '🇺🇸 США #84 · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇺🇸 США #24 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 195.123.240.65
   port: 443
@@ -1961,189 +1460,466 @@ proxies:
   reality-opts:
     public-key: StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE
     short-id: 19296c9f1bf9c7b1
-- name: '🇸🇬 Сингапур #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇺🇸 США #25 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 149.88.106.72
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: 143.246.215.173
+  port: 443
+  uuid: c45deb3c-18a7-4fbd-849c-525503c0e2a0
   udp: true
-  network: tcp
-  flow: xtls-rprx-vision
+  network: grpc
   tls: true
-  client-fingerprint: random
-  servername: cloudflare.com
+  client-fingerprint: firefox
+  servername: dji.com
   skip-cert-verify: false
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: '🇫🇮 Финляндия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+    public-key: raKDkd6enwwp48zJdGo-6UbTwgBETWS1X0DwwWhsZgY
+    short-id: 9cd31b52
+  grpc-opts:
+    grpc-service-name: grpc
+- name: '🇺🇸 США #27 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 172.67.130.187
-  port: 2083
-  uuid: 2b8738de-1af5-4267-b101-c05707769ed4
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: fans.liverpool.qzz.io
-  skip-cert-verify: false
-  ws-opts:
-    path: /eyJqdW5rIjoiY0Y0cENQUmxsNyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-    headers:
-      Host: fans.liverpool.qzz.io
-- name: '🇫🇮 Финляндия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 2.27.26.148
-  port: 443
-  uuid: c46844ba-1ee9-4592-8a40-dd220390f597
+  server: 66.132.239.9
+  port: 1443
+  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   client-fingerprint: firefox
-  servername: aq-1.global-cdn.org
+  servername: v1-dy.ixigua.com
   skip-cert-verify: false
   reality-opts:
-    public-key: HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8
-    short-id: 90f9d05bf95cb335
-- name: '🇫🇮 Финляндия #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+    public-key: VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4
+    short-id: c0056ef5
+- name: '🇺🇸 США #28 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 144.31.7.214
+  server: 2.24.124.64
   port: 443
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  uuid: 719b9354-45e2-4718-8709-d965b64554db
   udp: true
   network: tcp
   flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: edge
-  servername: fin4.starmy.store
-  skip-cert-verify: false
-  reality-opts:
-    public-key: wzvSZSUinIr5O9B18dCSOV6KhUOWUMSpLlRJ7rriVHM
-    short-id: babd90fce6c4baae
-- name: '🇫🇮 Финляндия #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 144.31.7.244
-  port: 443
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: edge
-  servername: fin7.starmy.store
-  skip-cert-verify: false
-  reality-opts:
-    public-key: SpJ_m3x3l5BoaLACieepIXKqJyJecO9Tbw3Y7s-_qBI
-    short-id: 7c4615605525e3b4
-- name: '🇫🇮 Финляндия #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: fin7.starmy.store
-  port: 443
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: edge
-  servername: fin7.starmy.store
-  skip-cert-verify: false
-  reality-opts:
-    public-key: SpJ_m3x3l5BoaLACieepIXKqJyJecO9Tbw3Y7s-_qBI
-    short-id: 7c4615605525e3b4
-- name: '🇫🇮 Финляндия #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 77.221.137.39
-  port: 443
-  uuid: 377e99dd-f99a-480f-b55d-481d4bc9ee84
-  udp: true
-  network: ws
   tls: true
   client-fingerprint: chrome
-  servername: servicequote.lucheeebezlimitnoekino.stream
+  servername: www.cloudflare.com
   skip-cert-verify: false
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: servicequote.lucheeebezlimitnoekino.stream
-- name: '🇫🇮 Финляндия #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  reality-opts:
+    public-key: zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls
+    short-id: 9f1fc5a631ef3126
+- name: '🇺🇸 США #31 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 130.49.10.4
+  server: 195.123.240.65
   port: 443
-  uuid: 00754787-07b0-f4b2-912e-a73ac0adcfb0
+  uuid: ce18d0eb-5c71-41f9-96e5-1632e22456e4
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE
+    short-id: 19296c9f1bf9c7b1
+- name: '🇺🇸 США #34 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 45.91.53.136
+  port: 8443
+  uuid: 73615e21-4571-447d-99ad-9c1f4d087578
+  udp: true
+  network: xhttp
+  tls: true
+  client-fingerprint: firefox
+  servername: cdn-us.cahmes.space
+  skip-cert-verify: false
+  reality-opts:
+    public-key: KZejN2d1cwCrITHNxFYQVZ4rpMTZzHgJd9p30MZm_3k
+    short-id: 6bd33a75ebc0f26e
+  xhttp-opts:
+    path: /xhttp
+    mode: stream-one
+    host: 45.91.53.136
+- name: '🇺🇸 США #41 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: y8.411111111.xyz
+  port: 443
+  uuid: 69941dde-7957-414d-8d75-6cb1382a1fbc
   udp: true
   network: xhttp
   tls: true
   client-fingerprint: chrome
-  servername: www.hp.com
+  servername: y8.411111111.xyz
+  alpn:
+  - h2
   skip-cert-verify: false
-  reality-opts:
-    public-key: QzFNQqkvBnDKIyjXUHJQe9jruaw9G5AV44vDC-qvnlo
-    short-id: ''
   xhttp-opts:
-    path: /
+    path: /ajM9ux5a1CRWn8chlDU
     mode: auto
-    host: www.hp.com
-- name: '🇫🇮 Финляндия #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+    host: y8.411111111.xyz
+- name: '🇺🇸 США #51 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 144.31.7.244
+  server: k0.7777198.xyz
   port: 443
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  uuid: 0794e316-7001-44a8-b846-17efd04c5bab
   udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: edge
-  servername: fin7.starmy.store
-  skip-cert-verify: false
-  reality-opts:
-    public-key: SpJ_m3x3l5BoaLACieepIXKqJyJecO9Tbw3Y7s-_qBI
-    short-id: 7c4615605525e3b4
-- name: '🇫🇮 Финляндия #9 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: 122153a9-76e6-459e-a41c-415406cd9505
-  udp: true
-  network: ws
+  network: xhttp
   tls: true
   client-fingerprint: chrome
-  servername: edge-ingest.cyou
+  servername: k0.7777198.xyz
+  alpn:
+  - h2
   skip-cert-verify: false
-  ws-opts:
-    path: /static/collect/62da59037c30/
-    headers:
-      Host: tochkacdn.top
-- name: '🇫🇷 Франция #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  xhttp-opts:
+    path: /ajM9ux5a1CRWn8chlDU
+    mode: auto
+    host: k0.7777198.xyz
+- name: '🇸🇬 Сингапур #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 172.99.189.133
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: 163.128.98.245
+  port: 443
+  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   client-fingerprint: random
-  servername: cloudflare.com
+  servername: www.apple.com
   skip-cert-verify: false
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- name: '🇫🇷 Франция #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
+    short-id: f85930b7b7fd1b57
+- name: '🇸🇬 Сингапур #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 189.74.117.18
+  server: 199.181.197.7
+  port: 8443
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  udp: true
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: speed.dulacloud.store
+  skip-cert-verify: false
+  ws-opts:
+    path: /dula?Telegram-WangCai2
+    headers:
+      Host: speed.dulacloud.store
+- name: '🇸🇬 Сингапур #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: sgp-02.file-rkat.online
   port: 443
-  uuid: e37c7460-0d52-4c47-bc4e-930aa4d933b4
+  uuid: b6bb120a-b681-43a4-a454-f9e2dcb435e2
+  udp: true
+  network: xhttp
+  tls: true
+  client-fingerprint: firefox
+  servername: sgp-02.file-rkat.online
+  skip-cert-verify: false
+  reality-opts:
+    public-key: HixyY-AS5LDk3aPvdJq5xrMNjuQyECKgmFqo4wTAJjI
+    short-id: 965ca6458e75a20b
+  xhttp-opts:
+    path: /static/af645ef9
+    mode: packet-up
+    host: sgp-02.file-rkat.online
+- name: '🇹🇷 Турция #1 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 161.104.89.31
+  port: 443
+  uuid: b6bb120a-b681-43a4-a454-f9e2dcb435e2
+  udp: true
+  network: xhttp
+  tls: true
+  client-fingerprint: edge
+  servername: turk-04.file-rkat.online
+  skip-cert-verify: false
+  reality-opts:
+    public-key: FxpBoFph9_zDrPXaJbHb-DF8Z2dfA1Yiz6_NGSpLUiI
+    short-id: c662ca5c26ebe0cc
+  xhttp-opts:
+    path: /public/7457e26e
+    mode: packet-up
+    host: turk-04.file-rkat.online
+- name: '🇹🇷 Турция #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 161.104.89.31
+  port: 443
+  uuid: b6bb120a-b681-43a4-a454-f9e2dcb435e2
+  udp: true
+  network: xhttp
+  tls: true
+  client-fingerprint: safari
+  servername: turk-04.file-rkat.online
+  skip-cert-verify: false
+  reality-opts:
+    public-key: FxpBoFph9_zDrPXaJbHb-DF8Z2dfA1Yiz6_NGSpLUiI
+    short-id: c662ca5c26ebe0cc
+  xhttp-opts:
+    path: /public/7457e26e
+    mode: packet-up
+    host: turk-04.file-rkat.online
+- name: '🇹🇷 Турция #4 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: turk-04.file-rkat.online
+  port: 443
+  uuid: b6bb120a-b681-43a4-a454-f9e2dcb435e2
+  udp: true
+  network: xhttp
+  tls: true
+  client-fingerprint: safari
+  servername: turk-04.file-rkat.online
+  skip-cert-verify: false
+  reality-opts:
+    public-key: FxpBoFph9_zDrPXaJbHb-DF8Z2dfA1Yiz6_NGSpLUiI
+    short-id: c662ca5c26ebe0cc
+  xhttp-opts:
+    path: /public/7457e26e
+    mode: packet-up
+    host: turk-04.file-rkat.online
+- name: '🇹🇷 Турция #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: turk-04.file-rkat.online
+  port: 443
+  uuid: b6bb120a-b681-43a4-a454-f9e2dcb435e2
+  udp: true
+  network: xhttp
+  tls: true
+  client-fingerprint: edge
+  servername: turk-04.file-rkat.online
+  skip-cert-verify: false
+  reality-opts:
+    public-key: FxpBoFph9_zDrPXaJbHb-DF8Z2dfA1Yiz6_NGSpLUiI
+    short-id: c662ca5c26ebe0cc
+  xhttp-opts:
+    path: /public/7457e26e
+    mode: packet-up
+    host: turk-04.file-rkat.online
+- name: '🇹🇷 Турция #6 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: turk-04.file-rkat.online
+  port: 443
+  uuid: b6bb120a-b681-43a4-a454-f9e2dcb435e2
+  udp: true
+  network: xhttp
+  tls: true
+  client-fingerprint: firefox
+  servername: turk-04.file-rkat.online
+  skip-cert-verify: false
+  reality-opts:
+    public-key: FxpBoFph9_zDrPXaJbHb-DF8Z2dfA1Yiz6_NGSpLUiI
+    short-id: c662ca5c26ebe0cc
+  xhttp-opts:
+    path: /public/7457e26e
+    mode: packet-up
+    host: turk-04.file-rkat.online
+- name: '🇫🇮 Финляндия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 178.214.125.6
+  port: 443
+  uuid: 8e0f350a-d57a-4f59-945a-1ca52efda968
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   client-fingerprint: firefox
-  servername: api.riveatlas.cc
+  servername: 7k2mx9qvwp.mail.ru
   skip-cert-verify: false
   reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
+    public-key: ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY
+    short-id: 6172ba9cffe9c22f
+- name: '🇫🇮 Финляндия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 178.214.125.6
+  port: 443
+  uuid: 8e0f350a-d57a-4f59-945a-1ca52efda968
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: 7k2mx9qvwp.mail.ru
+  skip-cert-verify: false
+  reality-opts:
+    public-key: ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY
+    short-id: 6172ba9cffe9c22f
+- name: '🇫🇮 Финляндия #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 196.198.111.197
+  port: 8443
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: chrome
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: false
+- name: '🇫🇮 Финляндия #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 196.198.111.197
+  port: 8443
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: chrome
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: false
+- name: '🇫🇮 Финляндия #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 31.76.84.56
+  port: 2304
+  uuid: 93da5463-7f33-40ed-bbf6-947dac3a24b0
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: fnhz.foxxxylife.world
+  skip-cert-verify: false
+  reality-opts:
+    public-key: PpzRbmCkUdQiOMG4cdFKH41r86O9_UckAIYGTiN7GwI
+    short-id: f108fb656583104e
+- name: '🇫🇮 Финляндия #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 83.141.92.108
+  port: 443
+  uuid: 21515aa4-9c17-48d3-8395-3f3ccecc5900
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: hosting.sywl5.club
+  skip-cert-verify: false
+  reality-opts:
+    public-key: eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY
+    short-id: fa6ca0ce38e58033
+- name: '🇫🇮 Финляндия #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: uae.ticket-planet.store
+  port: 2304
+  uuid: d4047f37-ef57-4b09-838a-d404fee845eb
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: fnhz.foxxxylife.world
+  skip-cert-verify: false
+  reality-opts:
+    public-key: PpzRbmCkUdQiOMG4cdFKH41r86O9_UckAIYGTiN7GwI
+    short-id: f108fb656583104e
+- name: '🇫🇮 Финляндия #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 2.27.208.168
+  port: 2087
+  uuid: 1f49d247-73d6-44a3-a15e-ff36b8e20ff3
+  udp: true
+  network: grpc
+  tls: true
+  client-fingerprint: firefox
+  servername: cdn.cloud-accel.uk
+  skip-cert-verify: false
+  reality-opts:
+    public-key: 571MqAac_UWho1PGyBZf5MFbaoIyi4DkX8sbR_P8o1c
+    short-id: ''
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: '🇫🇮 Финляндия #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: homelander-timeweb-109.196.102.163-01.cloudpeak.hosting
+  port: 55551
+  uuid: ad4f84d1-b071-49bb-b0aa-9c2fb1cf6626
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: kookas.fi
+  skip-cert-verify: false
+  reality-opts:
+    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+    short-id: 43dcff53849b81e6
+- name: '🇫🇮 Финляндия #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 13.143.181.216
+  port: 2083
+  uuid: 5bd1093a-7f32-4dea-a7e1-1461d310621f
+  udp: true
+  network: grpc
+  tls: true
+  client-fingerprint: firefox
+  servername: approach.redshadow.space
+  skip-cert-verify: false
+  reality-opts:
+    public-key: I435d2QJUbSwfZVauMcbX4p8SDFvEXyFUMzYsjFpv0g
+    short-id: 8eb00653652e47b6
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: '🇫🇮 Финляндия #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: approach.redshadow.space
+  port: 2083
+  uuid: 5bd1093a-7f32-4dea-a7e1-1461d310621f
+  udp: true
+  network: grpc
+  tls: true
+  client-fingerprint: firefox
+  servername: approach.redshadow.space
+  skip-cert-verify: false
+  reality-opts:
+    public-key: I435d2QJUbSwfZVauMcbX4p8SDFvEXyFUMzYsjFpv0g
+    short-id: 8eb00653652e47b6
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+- name: '🇫🇮 Финляндия #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: notes128.gazette.help
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: notes128.gazette.help
+  alpn:
+  - http/1.1
+  skip-cert-verify: false
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: '🇫🇷 Франция #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 169.58.236.100
+  port: 443
+  uuid: 27f173b9-dccb-4f67-858a-a728bc26f1b1
+  udp: true
+  network: ws
+  tls: true
+  client-fingerprint: chrome
+  servername: testas.hspro.xyz
+  skip-cert-verify: false
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: testas.hspro.xyz
+- name: '🇫🇷 Франция #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 145.223.68.58
+  port: 443
+  uuid: edb50d20-2d3e-4c1e-8a75-a17168a89aa5
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: chrome
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg
+    short-id: a44ff7d2e80213c2
 - name: '🇫🇷 Франция #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 145.223.68.58
@@ -2153,58 +1929,13 @@ proxies:
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   servername: www.cloudflare.com
   skip-cert-verify: false
   reality-opts:
     public-key: qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg
     short-id: a44ff7d2e80213c2
-- name: '🇫🇷 Франция #4 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 9.247.23.209
-  port: 443
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: chrome
-  servername: mother-earth.fyi
-  skip-cert-verify: false
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: ''
-- name: '🇫🇷 Франция #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 189.74.117.18
-  port: 443
-  uuid: e37c7460-0d52-4c47-bc4e-930aa4d933b4
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: edge
-  servername: api.riveatlas.cc
-  skip-cert-verify: false
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-- name: '🇫🇷 Франция #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 189.74.117.18
-  port: 443
-  uuid: e37c7460-0d52-4c47-bc4e-930aa4d933b4
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: safari
-  servername: api.riveatlas.cc
-  skip-cert-verify: false
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-- name: '🇫🇷 Франция #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇫🇷 Франция #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 145.223.68.58
   port: 443
@@ -2213,103 +1944,13 @@ proxies:
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   servername: www.cloudflare.com
   skip-cert-verify: false
   reality-opts:
     public-key: qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg
     short-id: a44ff7d2e80213c2
-- name: '🇫🇷 Франция #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 145.223.68.58
-  port: 443
-  uuid: edb50d20-2d3e-4c1e-8a75-a17168a89aa5
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg
-    short-id: a44ff7d2e80213c2
-- name: '🇫🇷 Франция #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 177.1.187.228
-  port: 8443
-  uuid: 9a97725d-12f6-4b67-9153-37d7130799f7
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: edge
-  servername: partners.gosuslugi.ru
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs
-    short-id: ''
-- name: '🇫🇷 Франция #10 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 177.1.187.228
-  port: 8443
-  uuid: 9a97725d-12f6-4b67-9153-37d7130799f7
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: partners.gosuslugi.ru
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs
-    short-id: ''
-- name: '🇫🇷 Франция #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 177.1.187.228
-  port: 8443
-  uuid: 9a97725d-12f6-4b67-9153-37d7130799f7
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: partners.gosuslugi.ru
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs
-    short-id: ''
-- name: '🇫🇷 Франция #12 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 177.1.187.228
-  port: 8443
-  uuid: 9a97725d-12f6-4b67-9153-37d7130799f7
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: chrome
-  servername: partners.gosuslugi.ru
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs
-    short-id: ''
-- name: '🇫🇷 Франция #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: mwfghjklsd.proxyaether.online
-  port: 8443
-  uuid: 9a97725d-12f6-4b67-9153-37d7130799f7
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: ios
-  servername: partners.gosuslugi.ru
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs
-    short-id: ''
-- name: '🇫🇷 Франция #14 · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇫🇷 Франция #5 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: api.ferrin.uk
   port: 443
@@ -2319,29 +1960,11 @@ proxies:
   tls: true
   client-fingerprint: firefox
   servername: 96c7d0b7.ferrin.uk
-  alpn:
-  - h2
   skip-cert-verify: false
   xhttp-opts:
     path: /fr
-    mode: stream-one
-    host: api.ferrin.uk
-- name: '🇨🇿 Чехия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 103.200.28.8
-  port: 25812
-  uuid: 893fdb90-b1a1-4235-8f0d-56aac1cfde9e
-  udp: true
-  network: grpc
-  tls: true
-  client-fingerprint: firefox
-  servername: cz2.jetstoreapp.ru
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
-    short-id: 8643513c64b7f35e
-  grpc-opts:
-    grpc-service-name: 7acacc2cc9d3
+    mode: auto
+    host: 96c7d0b7.ferrin.uk
 - name: '🇨🇭 Швейцария #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 45.90.59.15
@@ -2351,7 +1974,7 @@ proxies:
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: random
+  client-fingerprint: firefox
   servername: www.cloudflare.com
   skip-cert-verify: false
   reality-opts:
@@ -2366,121 +1989,29 @@ proxies:
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: firefox
+  client-fingerprint: random
   servername: www.cloudflare.com
   skip-cert-verify: false
   reality-opts:
     public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
     short-id: 19253fae84102271
-- name: '🇨🇭 Швейцария #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: ch3.skskks.top
-  port: 8443
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  udp: true
-  network: grpc
-  tls: true
-  client-fingerprint: chrome
-  servername: ch3.skskks.top
-  skip-cert-verify: false
-  reality-opts:
-    public-key: M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY
-    short-id: 81628ceb
-  grpc-opts:
-    grpc-service-name: ''
 - name: '🇸🇪 Швеция #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 62.93.166.168
+  server: 62.93.166.155
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   servername: cloudflare.com
   skip-cert-verify: false
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- name: '🇸🇪 Швеция #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 5.178.109.69
-  port: 443
-  uuid: 47316ab0-1d3c-4d73-bc55-9ca9ccfde361
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: www.tetrapak.com
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 6AIyGxXjBSWg9T4VTfneMZWgZjQrPVY6u9SdAHyouUw
-    short-id: af6daddea82034a1
-- name: '🇸🇪 Швеция #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: se03.kubservice.icu
-  port: 443
-  uuid: 4dda2318-9c0c-4713-b456-a9a64b541326
-  udp: true
-  network: grpc
-  tls: true
-  client-fingerprint: firefox
-  servername: se03.kubservice.icu
-  skip-cert-verify: false
-  reality-opts:
-    public-key: IWS55f_1c-aPE0Uk6VHwKEOsUlBciiZbgNXJt-B2hx4
-    short-id: ''
-  grpc-opts:
-    grpc-service-name: api.v2.SyncService
-- name: '🇸🇪 Швеция #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 200.165.234.74
-  port: 8457
-  uuid: c46844ba-1ee9-4592-8a40-dd220390f597
-  udp: true
-  network: xhttp
-  tls: true
-  client-fingerprint: firefox
-  servername: addons.mozilla.org
-  skip-cert-verify: false
-  reality-opts:
-    public-key: NoLIbCssob6T9HvprXBoNoYsZyDN650OViyAMePwp1c
-    short-id: 54cd1667f48828f9
-  xhttp-opts:
-    path: /api
-    mode: auto
-    host: 200.165.234.74
-- name: '🇸🇪 Швеция #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 48.102.143.203
-  port: 8443
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: firefox
-  servername: www.oxaeprivett.online
-  skip-cert-verify: false
-  reality-opts:
-    public-key: 1dA7Af_xJu6uwN93twu_q7HJTfzc83y2Q5hD3VCdnwk
-    short-id: a1b2c3d4e5f601
 - name: '🇪🇪 Эстония #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 196.198.111.213
-  port: 8443
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: chrome
-  servername: 6b128932-v4.cervantes.org.uk
-  skip-cert-verify: false
-- name: '🇪🇪 Эстония #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
   server: 196.198.111.244
   port: 8443
   uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
@@ -2491,111 +2022,11 @@ proxies:
   client-fingerprint: chrome
   servername: 6b128932-v4.cervantes.org.uk
   skip-cert-verify: false
-- name: '🇪🇪 Эстония #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 196.198.111.244
-  port: 8443
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-  udp: true
-  network: tcp
-  flow: xtls-rprx-vision
-  tls: true
-  client-fingerprint: chrome
-  servername: 6b128932-v4.cervantes.org.uk
-  skip-cert-verify: false
-- name: '🇪🇪 Эстония #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 190.93.246.1
-  port: 2053
-  uuid: 3e50a1fb-79f2-4ae4-be30-3b6e314beeaf
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: api-tll.skorishop.store
-  alpn:
-  - http/1.1
-  skip-cert-verify: false
-  ws-opts:
-    path: /assets-v2/static/
-    headers:
-      Host: api-tll.skorishop.store
 - name: '🇯🇵 Япония #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 129.153.71.28
-  port: 28863
-  uuid: 6c7c10f8-2387-4756-ab4b-64c9c6981f0e
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
-  skip-cert-verify: false
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
-- name: '🇯🇵 Япония #2 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 104.16.183.101
-  port: 443
-  uuid: 8344360f-0349-4784-a19f-33fd92e89389
-  udp: true
-  network: grpc
-  tls: true
-  client-fingerprint: safari
-  servername: sync.2ml.bid
-  skip-cert-verify: false
-  grpc-opts:
-    grpc-service-name: v3-direct
-- name: '🇯🇵 Япония #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 207.65.189.9
-  port: 443
-  uuid: 57715fc4-f787-4e90-9eb2-53fa515fbf37
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: spsudu.pages.dev
-  skip-cert-verify: false
-  ws-opts:
-    path: /
-    headers:
-      Host: spsudu.pages.dev
-- name: '🇯🇵 Япония #4 · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 104.19.28.32
-  port: 443
-  uuid: 8344360f-0349-4784-a19f-33fd92e89389
-  udp: true
-  network: grpc
-  tls: true
-  client-fingerprint: chrome
-  servername: sync.2ml.bid
-  skip-cert-verify: false
-  grpc-opts:
-    grpc-service-name: v3-direct
-- name: '🇯🇵 Япония #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
   server: 142.91.101.39
   port: 627
-  uuid: 796a9d06-1dca-4729-88cb-7c3e36153e84
-  udp: true
-  network: ws
-  tls: true
-  client-fingerprint: chrome
-  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
-  skip-cert-verify: false
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
-- name: '🇯🇵 Япония #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  type: vless
-  server: 142.91.101.39
-  port: 627
-  uuid: e27ffb19-314e-449b-ac9b-44b28cf50ef5
+  uuid: 3f87daa8-3af8-40a0-b655-127911e008dc
   udp: true
   network: ws
   tls: true
@@ -2606,51 +2037,126 @@ proxies:
     path: /@Marisa_kristi
     headers:
       Host: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
-- name: '🇯🇵 Япония #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+- name: '🇯🇵 Япония #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
   server: 142.91.101.39
   port: 627
-  uuid: 7ceadcf6-4376-4a2e-8e3b-bf57512bd9f8
+  uuid: 8199228b-e84b-42a2-9268-e400391e483a
   udp: true
   network: ws
   tls: true
   client-fingerprint: chrome
-  servername: jr61rsc8fog5f.l6yr5b4ialxnf2ll2zcsgmlqf3u.workers.dev
+  servername: 9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev
   skip-cert-verify: false
   ws-opts:
     path: /@Marisa_kristi
     headers:
-      Host: jr61rsc8fog5f.l6yr5b4ialxnf2ll2zcsgmlqf3u.workers.dev
+      Host: 9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev
 - name: '🇯🇵 Япония #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 142.91.101.39
-  port: 627
-  uuid: 07d3f54d-a59f-44e6-9ba7-c0440ffa799c
+  server: 172.64.80.1
+  port: 443
+  uuid: 8344360f-0349-4784-a19f-33fd92e89389
+  udp: true
+  network: grpc
+  tls: true
+  client-fingerprint: chrome
+  servername: sync.2ml.bid
+  skip-cert-verify: false
+  grpc-opts:
+    grpc-service-name: v3-direct
+- name: '🇯🇵 Япония #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 103.112.70.144
+  port: 35812
+  uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
+  udp: true
+  network: grpc
+  tls: true
+  client-fingerprint: firefox
+  servername: jp.jetstoreapp.ru
+  skip-cert-verify: false
+  reality-opts:
+    public-key: cSal9XsBbuRdzgFIfn75nnoFZJTWmzEj3mYb1E8msEk
+    short-id: 9323df4cb9e0842a
+  grpc-opts:
+    grpc-service-name: 5eb5c18502f0
+- name: '🇯🇵 Япония #13 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 188.120.225.85
+  port: 41448
+  uuid: 3f65c8c2-43e1-4552-89f1-912fa683ad41
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: chrome
+  servername: www.booking.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I
+    short-id: 09f696119a54ea3c
+- name: '🇯🇵 Япония #15 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 104.16.10.234
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   network: ws
   tls: true
   client-fingerprint: chrome
-  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+  servername: jp3.yohototo.top
   skip-cert-verify: false
   ws-opts:
-    path: /@Marisa_kristi
+    path: /tyxyws
     headers:
-      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-- name: '🇷🇺 Россия #6 · 📶 Белые списки'
+      Host: jp3.yohototo.top
+- name: '🇯🇵 Япония #16 · 🌍 Блокировки · 📶 Белые списки'
   type: vless
-  server: 85.192.30.179
-  port: 8443
-  uuid: 1f93b2d4-f75b-411a-9142-137601d600f0
+  server: 188.120.225.85
+  port: 41448
+  uuid: 3f65c8c2-43e1-4552-89f1-912fa683ad41
   udp: true
   network: tcp
   flow: xtls-rprx-vision
   tls: true
   client-fingerprint: firefox
+  servername: www.booking.com
   skip-cert-verify: false
   reality-opts:
-    public-key: fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg
-    short-id: abcd
-- name: '🇷🇺 Россия #7 · 📶 Белые списки'
+    public-key: EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I
+    short-id: 09f696119a54ea3c
+- name: '🇯🇵 Япония #24 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 188.120.225.85
+  port: 41448
+  uuid: 3f65c8c2-43e1-4552-89f1-912fa683ad41
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: qq
+  servername: www.booking.com
+  skip-cert-verify: false
+  reality-opts:
+    public-key: EbXSjwJKAI1cmU2TK3af62qS2k58x8Rnct1525c0m1I
+    short-id: 09f696119a54ea3c
+- name: '🇯🇵 Япония #29 · 🌍 Блокировки · 📶 Белые списки'
+  type: vless
+  server: 5.104.83.202
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  network: ws
+  tls: true
+  client-fingerprint: unsafe
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: '🇷🇺 Россия #1 · 📶 Белые списки'
   type: vless
   server: 80.66.79.158
   port: 443
@@ -2664,7 +2170,51 @@ proxies:
   reality-opts:
     public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
     short-id: ec25ece1e3a2ca63
-- name: '🇷🇺 Россия #8 · 📶 Белые списки'
+- name: '🇷🇺 Россия #2 · 📶 Белые списки'
+  type: vless
+  server: 176.108.249.76
+  port: 9443
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: firefox
+  servername: www.io.ozone.ru
+  skip-cert-verify: false
+  reality-opts:
+    public-key: im7-98zxWz_OGimQfeoN_Y5p1tAy8KoZCxOe2wOeWS4
+    short-id: ''
+- name: '🇷🇺 Россия #3 · 📶 Белые списки'
+  type: vless
+  server: 176.108.249.76
+  port: 9443
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: ios
+  servername: www.io.ozone.ru
+  skip-cert-verify: false
+  reality-opts:
+    public-key: im7-98zxWz_OGimQfeoN_Y5p1tAy8KoZCxOe2wOeWS4
+    short-id: ''
+- name: '🇷🇺 Россия #4 · 📶 Белые списки'
+  type: vless
+  server: 80.66.79.158
+  port: 443
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  udp: true
+  network: tcp
+  tls: true
+  client-fingerprint: chrome
+  servername: 90ac46t.msk1.safetunn.shop
+  skip-cert-verify: false
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: ec25ece1e3a2ca63
+- name: '🇷🇺 Россия #5 · 📶 Белые списки'
   type: vless
   server: 80.66.79.158
   port: 443
@@ -2678,6 +2228,21 @@ proxies:
   reality-opts:
     public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
     short-id: ec25ece1e3a2ca63
+- name: '🇷🇺 Россия #6 · 📶 Белые списки'
+  type: vless
+  server: 176.108.249.76
+  port: 9443
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  network: tcp
+  flow: xtls-rprx-vision
+  tls: true
+  client-fingerprint: chrome
+  servername: www.io.ozone.ru
+  skip-cert-verify: false
+  reality-opts:
+    public-key: im7-98zxWz_OGimQfeoN_Y5p1tAy8KoZCxOe2wOeWS4
+    short-id: ''
 proxy-groups:
 - name: 🚀 NordLine_Free
   type: select
@@ -2692,63 +2257,50 @@ proxy-groups:
 - name: 🌍 Обычные блокировки-авто
   type: url-test
   proxies: &id001
-  - '🇦🇹 Австрия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇦🇲 Армения #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇧🇬 Болгария #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇧🇬 Болгария #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #1 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #2 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇬🇧 Великобритания #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇬🇧 Великобритания #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #10 · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #14 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #15 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #16 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #17 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #18 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #19 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #20 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #21 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #34 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇷 Греция #1 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #50 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #51 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #52 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #53 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #54 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #55 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #56 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇭🇰 Гонконг #1 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇮🇩 Индонезия #1 · 🌍 Блокировки · 📶 Белые списки'
   - '🇪🇸 Испания #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇸 Испания #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇸 Испания #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇪🇸 Испания #2 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇪🇸 Испания #3 · 🌍 Блокировки · 📶 Белые списки'
   - '🇮🇹 Италия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇮🇹 Италия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇮🇹 Италия #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇮🇹 Италия #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇰🇿 Казахстан #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇰🇿 Казахстан #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇰🇿 Казахстан #1 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇰🇿 Казахстан #2 · 🌍 Блокировки · 📶 Белые списки'
   - '🇰🇿 Казахстан #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇦 Канада #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇨🇦 Канада #1 · 🌍 Блокировки · 📶 Белые списки'
   - '🇨🇦 Канада #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇦 Канада #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇦 Канада #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇨🇦 Канада #3 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇨🇦 Канада #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇱🇻 Латвия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇻 Латвия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇹 Литва #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇹 Литва #4 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇹 Литва #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇹 Литва #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇱🇻 Латвия #2 · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
@@ -2763,32 +2315,22 @@ proxy-groups:
   - '🇳🇱 Нидерланды #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #14 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #15 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #16 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #17 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #22 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #26 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #36 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #37 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #38 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #40 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #59 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇳🇱 Нидерланды #15 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇳🇱 Нидерланды #16 · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #2 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #6 · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #8 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #10 · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #14 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #15 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #16 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #17 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #14 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇷🇴 Румыния #1 · 🌍 Блокировки · 📶 Белые списки'
   - '🇷🇴 Румыния #2 · 🌍 Блокировки · 📶 Белые списки'
   - '🇷🇴 Румыния #3 · 🌍 Блокировки · 📶 Белые списки'
@@ -2797,31 +2339,34 @@ proxy-groups:
   - '🇺🇸 США #2 · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #3 · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #5 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #14 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #15 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #10 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #14 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #15 · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #16 · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #17 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #18 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #19 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #20 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #27 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #64 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #68 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #69 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #77 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #79 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #82 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #84 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #21 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #23 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #24 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #25 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #27 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #28 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #31 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #34 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #41 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #51 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇸🇬 Сингапур #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇸🇬 Сингапур #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇸🇬 Сингапур #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #1 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #4 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #6 · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
@@ -2830,42 +2375,28 @@ proxy-groups:
   - '🇫🇮 Финляндия #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇮 Финляндия #9 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇮 Финляндия #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇮 Финляндия #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇮 Финляндия #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇮 Финляндия #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇷 Франция #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇷 Франция #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇷 Франция #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #4 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #10 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #12 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #14 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇿 Чехия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇷 Франция #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇷 Франция #5 · 🌍 Блокировки · 📶 Белые списки'
   - '🇨🇭 Швейцария #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇨🇭 Швейцария #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇭 Швейцария #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇸🇪 Швеция #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇸🇪 Швеция #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇸🇪 Швеция #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇸🇪 Швеция #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇸🇪 Швеция #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇪🇪 Эстония #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇪 Эстония #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇪 Эстония #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇪 Эстония #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇯🇵 Япония #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #2 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #4 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇯🇵 Япония #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #13 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #15 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #16 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #24 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #29 · 🌍 Блокировки · 📶 Белые списки'
   url: https://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
@@ -2880,63 +2411,50 @@ proxy-groups:
 - name: 📶 Белые списки-авто
   type: url-test
   proxies:
-  - '🇦🇹 Австрия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇦🇲 Армения #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇧🇬 Болгария #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇧🇬 Болгария #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #1 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #2 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇬🇧 Великобритания #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇬🇧 Великобритания #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #10 · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #14 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #15 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #16 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #17 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #18 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #19 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #20 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #21 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #34 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇷 Греция #1 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #50 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #51 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #52 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #53 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #54 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #55 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #56 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇭🇰 Гонконг #1 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇮🇩 Индонезия #1 · 🌍 Блокировки · 📶 Белые списки'
   - '🇪🇸 Испания #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇸 Испания #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇸 Испания #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇪🇸 Испания #2 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇪🇸 Испания #3 · 🌍 Блокировки · 📶 Белые списки'
   - '🇮🇹 Италия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇮🇹 Италия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇮🇹 Италия #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇮🇹 Италия #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇰🇿 Казахстан #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇰🇿 Казахстан #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇰🇿 Казахстан #1 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇰🇿 Казахстан #2 · 🌍 Блокировки · 📶 Белые списки'
   - '🇰🇿 Казахстан #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇦 Канада #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇨🇦 Канада #1 · 🌍 Блокировки · 📶 Белые списки'
   - '🇨🇦 Канада #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇦 Канада #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇦 Канада #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇨🇦 Канада #3 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇨🇦 Канада #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇱🇻 Латвия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇻 Латвия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇹 Литва #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇹 Литва #4 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇹 Литва #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇹 Литва #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇱🇻 Латвия #2 · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
@@ -2951,32 +2469,22 @@ proxy-groups:
   - '🇳🇱 Нидерланды #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #14 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #15 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #16 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #17 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #22 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #26 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #36 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #37 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #38 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #40 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #59 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇳🇱 Нидерланды #15 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇳🇱 Нидерланды #16 · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #2 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #6 · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #8 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #10 · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #14 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #15 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #16 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #17 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #14 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇷🇴 Румыния #1 · 🌍 Блокировки · 📶 Белые списки'
   - '🇷🇴 Румыния #2 · 🌍 Блокировки · 📶 Белые списки'
   - '🇷🇴 Румыния #3 · 🌍 Блокировки · 📶 Белые списки'
@@ -2985,31 +2493,34 @@ proxy-groups:
   - '🇺🇸 США #2 · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #3 · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #5 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #14 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #15 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #10 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #14 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #15 · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #16 · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #17 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #18 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #19 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #20 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #27 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #64 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #68 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #69 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #77 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #79 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #82 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #84 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #21 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #23 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #24 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #25 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #27 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #28 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #31 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #34 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #41 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #51 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇸🇬 Сингапур #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇸🇬 Сингапур #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇸🇬 Сингапур #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #1 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #4 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #6 · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
@@ -3018,45 +2529,34 @@ proxy-groups:
   - '🇫🇮 Финляндия #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇮 Финляндия #9 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇮 Финляндия #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇮 Финляндия #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇮 Финляндия #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇮 Финляндия #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇷 Франция #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇷 Франция #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇷 Франция #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #4 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #10 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #12 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #14 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇿 Чехия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇷 Франция #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇷 Франция #5 · 🌍 Блокировки · 📶 Белые списки'
   - '🇨🇭 Швейцария #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇨🇭 Швейцария #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇭 Швейцария #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇸🇪 Швеция #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇸🇪 Швеция #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇸🇪 Швеция #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇸🇪 Швеция #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇸🇪 Швеция #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇪🇪 Эстония #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇪 Эстония #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇪 Эстония #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇪 Эстония #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇯🇵 Япония #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #2 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #4 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇯🇵 Япония #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #13 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #15 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #16 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #24 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #29 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇷🇺 Россия #1 · 📶 Белые списки'
+  - '🇷🇺 Россия #2 · 📶 Белые списки'
+  - '🇷🇺 Россия #3 · 📶 Белые списки'
+  - '🇷🇺 Россия #4 · 📶 Белые списки'
+  - '🇷🇺 Россия #5 · 📶 Белые списки'
   - '🇷🇺 Россия #6 · 📶 Белые списки'
-  - '🇷🇺 Россия #7 · 📶 Белые списки'
-  - '🇷🇺 Россия #8 · 📶 Белые списки'
   url: https://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
@@ -3064,52 +2564,37 @@ proxy-groups:
 - name: 🧠 ИИ-авто
   type: url-test
   proxies:
-  - '🇦🇹 Австрия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇦🇲 Армения #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇧🇬 Болгария #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇧🇬 Болгария #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇬🇧 Великобритания #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇬🇧 Великобритания #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #14 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #15 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #19 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #50 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #54 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #56 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇪🇸 Испания #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇸 Испания #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇸 Испания #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇮🇹 Италия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇮🇹 Италия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇮🇹 Италия #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇮🇹 Италия #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇰🇿 Казахстан #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇰🇿 Казахстан #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇰🇿 Казахстан #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇦 Канада #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇨🇦 Канада #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇦 Канада #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇦 Канада #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇨🇦 Канада #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇱🇻 Латвия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇻 Латвия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇹 Литва #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇹 Литва #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇹 Литва #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
@@ -3123,33 +2608,35 @@ proxy-groups:
   - '🇳🇱 Нидерланды #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #15 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #16 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #17 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #14 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #14 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #15 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #77 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #23 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #25 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #27 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #28 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #34 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #41 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #51 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇸🇬 Сингапур #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇸🇬 Сингапур #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇸🇬 Сингапур #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
@@ -3158,35 +2645,23 @@ proxy-groups:
   - '🇫🇮 Финляндия #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇮 Финляндия #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇮 Финляндия #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇮 Финляндия #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇮 Финляндия #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇷 Франция #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇷 Франция #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇷 Франция #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇿 Чехия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇷 Франция #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇨🇭 Швейцария #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇨🇭 Швейцария #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇭 Швейцария #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇸🇪 Швеция #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇸🇪 Швеция #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇸🇪 Швеция #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇸🇪 Швеция #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇸🇪 Швеция #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇪🇪 Эстония #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇪 Эстония #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇪 Эстония #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇪 Эстония #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇯🇵 Япония #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇯🇵 Япония #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #24 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   url: https://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
@@ -3194,9 +2669,12 @@ proxy-groups:
 - name: 🇷🇺 Только РФ-авто
   type: url-test
   proxies:
+  - '🇷🇺 Россия #1 · 📶 Белые списки'
+  - '🇷🇺 Россия #2 · 📶 Белые списки'
+  - '🇷🇺 Россия #3 · 📶 Белые списки'
+  - '🇷🇺 Россия #4 · 📶 Белые списки'
+  - '🇷🇺 Россия #5 · 📶 Белые списки'
   - '🇷🇺 Россия #6 · 📶 Белые списки'
-  - '🇷🇺 Россия #7 · 📶 Белые списки'
-  - '🇷🇺 Россия #8 · 📶 Белые списки'
   url: https://www.gstatic.com/generate_204
   interval: 180
   tolerance: 50
@@ -3204,63 +2682,50 @@ proxy-groups:
 - name: 🖐 Выбрать вручную
   type: select
   proxies:
-  - '🇦🇹 Австрия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇦🇲 Армения #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇧🇬 Болгария #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇧🇬 Болгария #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #1 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #2 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇬🇧 Великобритания #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇬🇧 Великобритания #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇬🇧 Великобритания #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇧 Великобритания #10 · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇩🇪 Германия #14 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #15 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #16 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #17 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #18 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #19 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #20 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #21 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇩🇪 Германия #34 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇬🇷 Греция #1 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #50 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #51 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #52 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #53 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #54 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #55 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇩🇪 Германия #56 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇭🇰 Гонконг #1 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇮🇩 Индонезия #1 · 🌍 Блокировки · 📶 Белые списки'
   - '🇪🇸 Испания #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇸 Испания #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇸 Испания #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇪🇸 Испания #2 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇪🇸 Испания #3 · 🌍 Блокировки · 📶 Белые списки'
   - '🇮🇹 Италия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇮🇹 Италия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇮🇹 Италия #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇮🇹 Италия #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇰🇿 Казахстан #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇰🇿 Казахстан #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇰🇿 Казахстан #1 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇰🇿 Казахстан #2 · 🌍 Блокировки · 📶 Белые списки'
   - '🇰🇿 Казахстан #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇦 Канада #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇨🇦 Канада #1 · 🌍 Блокировки · 📶 Белые списки'
   - '🇨🇦 Канада #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇦 Канада #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇦 Канада #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇨🇦 Канада #3 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇨🇦 Канада #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇱🇻 Латвия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇻 Латвия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇹 Литва #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇹 Литва #4 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇹 Литва #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇱🇹 Литва #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇱🇻 Латвия #2 · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
@@ -3275,32 +2740,22 @@ proxy-groups:
   - '🇳🇱 Нидерланды #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇳🇱 Нидерланды #14 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #15 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #16 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #17 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #22 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #26 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #36 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #37 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #38 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #40 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇳🇱 Нидерланды #59 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇳🇱 Нидерланды #15 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇳🇱 Нидерланды #16 · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #2 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #6 · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #8 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #10 · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇵🇱 Польша #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #14 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #15 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #16 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇵🇱 Польша #17 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇵🇱 Польша #14 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇷🇴 Румыния #1 · 🌍 Блокировки · 📶 Белые списки'
   - '🇷🇴 Румыния #2 · 🌍 Блокировки · 📶 Белые списки'
   - '🇷🇴 Румыния #3 · 🌍 Блокировки · 📶 Белые списки'
@@ -3309,31 +2764,34 @@ proxy-groups:
   - '🇺🇸 США #2 · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #3 · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #5 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #14 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #15 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #10 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #14 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #15 · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #16 · 🌍 Блокировки · 📶 Белые списки'
   - '🇺🇸 США #17 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #18 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #19 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #20 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #27 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #64 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #68 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #69 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #77 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #79 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #82 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇺🇸 США #84 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #21 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #23 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #24 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #25 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #27 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #28 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #31 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #34 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #41 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇺🇸 США #51 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇸🇬 Сингапур #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇸🇬 Сингапур #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇸🇬 Сингапур #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #1 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #4 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇹🇷 Турция #6 · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
@@ -3342,45 +2800,34 @@ proxy-groups:
   - '🇫🇮 Финляндия #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇮 Финляндия #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇮 Финляндия #9 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇮 Финляндия #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇮 Финляндия #10 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇮 Финляндия #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇮 Финляндия #12 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇷 Франция #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇷 Франция #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇫🇷 Франция #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #4 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #10 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #12 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #13 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇫🇷 Франция #14 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇿 Чехия #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇷 Франция #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇫🇷 Франция #5 · 🌍 Блокировки · 📶 Белые списки'
   - '🇨🇭 Швейцария #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇨🇭 Швейцария #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇨🇭 Швейцария #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇸🇪 Швеция #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇸🇪 Швеция #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇸🇪 Швеция #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇸🇪 Швеция #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇸🇪 Швеция #9 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇪🇪 Эстония #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇪 Эстония #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇪 Эстония #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇪🇪 Эстония #4 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇯🇵 Япония #1 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #2 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #3 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #4 · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #5 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #6 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
-  - '🇯🇵 Япония #7 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #2 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
   - '🇯🇵 Япония #8 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #11 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #13 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #15 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #16 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #24 · 🤖 ИИ · 🌍 Блокировки · 📶 Белые списки'
+  - '🇯🇵 Япония #29 · 🌍 Блокировки · 📶 Белые списки'
+  - '🇷🇺 Россия #1 · 📶 Белые списки'
+  - '🇷🇺 Россия #2 · 📶 Белые списки'
+  - '🇷🇺 Россия #3 · 📶 Белые списки'
+  - '🇷🇺 Россия #4 · 📶 Белые списки'
+  - '🇷🇺 Россия #5 · 📶 Белые списки'
   - '🇷🇺 Россия #6 · 📶 Белые списки'
-  - '🇷🇺 Россия #7 · 📶 Белые списки'
-  - '🇷🇺 Россия #8 · 📶 Белые списки'
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
